@@ -18,6 +18,7 @@ public class TrainScenery {
 
 	public static final int LOOP_LENGTH = 3 * TILE_LENGTH;
 	public static final int TRACK_SPACING = 15 * 16;
+	public static final int HEIGHT = 116;
 
     private final FrustumIntersection frustum = new FrustumIntersection();
     private final Matrix4f clip = new Matrix4f();
@@ -68,7 +69,7 @@ public class TrainScenery {
 
         float relativeX = (float) (x - cameraX);
         dx = (relativeX + side * TILE_LENGTH + scroll) % LOOP_LENGTH - LOOP_LENGTH / 2f - relativeX;
-        dy = 116;
+        dy = HEIGHT;
         dz = -side * TRACK_SPACING;
     }
 
